@@ -1,6 +1,6 @@
 # Optional rendering and artifact follow-up
 
-No new issue was filed. The [shared diagnostic draft](../../followup-upstream-issues.md#optional-rendering-diagnostics-observations-no-new-issue-filed) distinguishes expected missing-DISPLAY errors on both runtimes from the earlier MultibodyComponents.Render/Makie dependency diagnostic.
+No new issue was filed. The [shared diagnostic draft](https://github.com/DyadLang/DyadDemos/blob/main/followup-upstream-issues.md#optional-rendering-diagnostics-observations-no-new-issue-filed) distinguishes expected missing-DISPLAY errors on both runtimes from the earlier MultibodyComponents.Render/Makie dependency diagnostic.
 
 The fresh rc2 explicit-import probe successfully loaded Render (MultibodyComponents 0.3.0, Makie 0.24.16) and retried extensions; it did not reproduce the earlier dependency diagnostic or validate a GUI. A useful upstream report needs the original failing package-test sandbox context. MultibodyComponents is absent from the 3.4 distribution.
 
@@ -18,6 +18,6 @@ then failed in **73.975772 s** on the generated Hello `T_inf` parameter cycle.
 The exact block passes against the original 3.4 model (0.289241 s) and fails on
 rc2 (0.212930 s); all other eleven component behavior blocks pass on both.
 This supersedes the artifact blockage and extends the
-[constructor/docs-generation issue draft](../../followup-upstream-issues.md#new-draft-generated-behavior-examples-create-self-referential-bindings).
+[constructor/docs-generation issue draft](https://github.com/DyadLang/DyadDemos/blob/main/followup-upstream-issues.md#new-draft-generated-behavior-examples-create-self-referential-bindings).
 See [commands, logs and limits](followup-validation.md#release-assets-access-retry).
 No upstream issue was filed, and no model or acceptance check was weakened.

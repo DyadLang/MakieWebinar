@@ -12,6 +12,16 @@ It accompanies a webinar given in January 2026.
 
 <img alt="An interactive dashboard showing a lumped thermal model with T0 and Tinf parameter controls" src="plots/readme_image.png" width=500/>
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/MakieWebinar.git
+cd MakieWebinar
+```
+
 ## Read the scripts, in this order
 
 The tutorial *is* the `scripts/` directory. Each file stands alone, runs as-is,
@@ -76,7 +86,7 @@ The models use the Dyad 3.6.0 Julia distribution. For tutorial scripts, activate
 [Upgrade validation](docs/upgrade-3.6-validation.md) records the headless checks ([3.5 record](docs/upgrade-3.5-validation.md)).
 
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ## Project Structure
